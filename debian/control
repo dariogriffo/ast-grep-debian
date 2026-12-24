@@ -1,0 +1,26 @@
+Source: ast-grep
+Section: devel
+Priority: optional
+Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Build-Depends: debhelper-compat (= 13), wget, ca-certificates, unzip
+Standards-Version: 4.6.2
+Homepage: https://ast-grep.github.io/
+Rules-Requires-Root: no
+
+Package: ast-grep
+Architecture: amd64 arm64
+Depends: ${misc:Depends}, ${ast-grep:Depends}, libgcc-s1
+Description: structural code search, lint and rewrite tool
+ ast-grep (sg) searches code by its syntax tree instead of by text. Patterns
+ are written as ordinary code with metavariables such as $A, so one pattern
+ matches every equivalent expression regardless of formatting. It rewrites
+ matches, scans a project against YAML lint rules with fixes, tests those
+ rules, and runs as a language server. It is built on tree-sitter and
+ supports more than 20 languages, including C, C++, Go, Java, JavaScript,
+ TypeScript, Python, Rust and Ruby.
+ .
+ This package installs the command as "ast-grep" only, with bash, zsh and
+ fish completions. Upstream also ships a short alias "sg"; it is omitted on
+ purpose because /usr/bin/sg is the standard "switch group" command from the
+ login or util-linux-extra package. Add "alias sg=ast-grep" to your shell
+ profile if you want the short name.

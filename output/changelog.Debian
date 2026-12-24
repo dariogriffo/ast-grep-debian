@@ -1,0 +1,38 @@
+ast-grep (FULL_VERSION) stable; urgency=low
+
+  ## 0.51.4 (2026-12-12)
+
+  - `ast-grep outline` lists every name of Go multi-name declarations and
+    grouped types, Rust type aliases with const/static visibility, and every
+    module of Python plain and parenthesized from-imports.
+    ([#3169](https://github.com/ast-grep/ast-grep/pull/3169))
+    ([#3125](https://github.com/ast-grep/ast-grep/pull/3125))
+    ([#3141](https://github.com/ast-grep/ast-grep/pull/3141))
+    ([#3159](https://github.com/ast-grep/ast-grep/pull/3159))
+  - Rules: `has` and `inside` check every child of a repeated field, forwarded
+    param captures are exported, and node/event limits are lifted for rule
+    files. ([#3157](https://github.com/ast-grep/ast-grep/pull/3157))
+    ([#3152](https://github.com/ast-grep/ast-grep/pull/3152))
+    ([#3165](https://github.com/ast-grep/ast-grep/pull/3165))
+  - `ast-grep test` creates nested snapshot directories and rejects snapshot
+    paths outside the test directory; SARIF output declares columnKind.
+    ([#3162](https://github.com/ast-grep/ast-grep/pull/3162))
+    ([#3120](https://github.com/ast-grep/ast-grep/pull/3120))
+    ([#3119](https://github.com/ast-grep/ast-grep/pull/3119))
+
+  ## 0.51.3 (2026-11-16)
+
+  - Built-in outline rules can be loaded from the project config.
+    ([#2978](https://github.com/ast-grep/ast-grep/pull/2978))
+  - A range rule may have a single column on a single line.
+    ([#3091](https://github.com/ast-grep/ast-grep/pull/3091))
+
+  ## 0.51.2 (2026-11-11)
+
+  - The language server reports columns in UTF-16 code units.
+    ([#3060](https://github.com/ast-grep/ast-grep/pull/3060))
+  - The convert transform no longer splits words at digits.
+    ([#3070](https://github.com/ast-grep/ast-grep/pull/3070))
+
+  Older entries have been trimmed. The complete upstream changelog lives at
+  https://github.com/ast-grep/ast-grep/blob/main/CHANGELOG.md
